@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inson tanasi | Human Body</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Orqa fondagi yurak: scroll qilinganda aylanadi va siljiydi -->
+<div id="bgHeart" aria-hidden="true"><svg viewBox="0 0 200 200">
+  <path class="vessel" d="M92 62C85 20 130 12 138 45M112 65V15M70 70C55 50 60 30 55 15"/>
+  <path class="muscle" d="M100 185C55 160 25 120 38 80C48 50 85 50 100 72C120 48 165 55 167 95C168 135 135 165 100 185Z"/>
+  <path class="vein" d="M100 72C95 105 125 125 112 165M101 105L72 130M110 128L140 112"/>
+</svg></div>
+
+<header>
+  <a href="#home" class="logo">🧬 Human Body</a>
+  <nav id="nav"></nav>
+  <select id="lang" aria-label="Language"><option value="0">🇺🇿 UZ</option><option value="1">🇷🇺 RU</option><option value="2">🇬🇧 EN</option></select>
+  <button id="theme" aria-label="Theme"></button>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <h1 data-t="title"></h1>
+    <p data-t="intro"></p>
+    <input id="search" type="search" autocomplete="off">
+    <div id="results" class="grid"></div>
+    <div id="regions" class="grid"></div>
+  </section>
+
+  <section id="anatomy">
+    <h2 data-t="anatomy"></h2>
+    <p data-t="hint"></p>
+    <div class="lab">
+      <div class="glass">
+        <div id="layers" class="row"></div>
+        <div id="stage"><div id="model"></div></div>
+        <div class="row">
+          <button data-act="turn">↻ 180°</button><button data-act="in">＋</button><button data-act="out">－</button>
+        </div>
+      </div>
+      <aside id="info" class="glass"></aside>
+    </div>
+  </section>
+
+  <section id="organs"><h2 data-t="organs"></h2><div class="grid" data-list="o"></div></section>
+  <section id="muscles"><h2 data-t="muscles"></h2><div class="grid" data-list="m"></div></section>
+  <section id="bones"><h2 data-t="bones"></h2><div class="grid" data-list="b"></div></section>
+  <section id="systems"><h2 data-t="systems"></h2><div class="grid" id="sys"></div></section>
+  <section id="tests"><h2 data-t="tests"></h2><div id="quiz" class="glass"></div></section>
+</main>
+
+<footer>
+  <b>🧬 Inson tanasi / Human Body</b>
+  <p data-t="note"></p>
+  <small>© 2026 Human Body</small>
+</footer>
+
+<dialog id="modal"><button id="close">✕</button><div id="modalBody"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
